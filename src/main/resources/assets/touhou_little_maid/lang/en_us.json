@@ -97,6 +97,7 @@
   "ai.touhou_little_maid.chat.site.gemini.name": "Gemini",
   "ai.touhou_little_maid.chat.site.grok.name": "Grok",
   "ai.touhou_little_maid.chat.site.openrouter.name": "Open Router",
+  "ai.touhou_little_maid.chat.site.aimlapi.name": "AI/ML API",
   "ai.touhou_little_maid.chat.tool_call.query_game_context": "Query Game Context for \"%s\"",
   "ai.touhou_little_maid.chat.tool_call.query_minecraft_wiki": "Query Minecraft Wiki for \"%s\"",
   "ai.touhou_little_maid.chat.tool_call.query_minecraft_wiki.formulating.1": "Flipping through the grimoire... wait, I mean the Wiki...",

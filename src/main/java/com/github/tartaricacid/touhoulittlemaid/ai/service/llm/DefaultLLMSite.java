@@ -73,6 +73,12 @@ public final class DefaultLLMSite {
             ), "xiaomi/mimo-v2-flash", "google/gemini-3-flash-preview", "x-ai/grok-4.1-fast"
     );
 
+    public static LLMOpenAISite AIMLAPI = createSite("aimlapi",
+            "https://api.aimlapi.com/v1/chat/completions",
+            "deepseek/deepseek-v4.1-flash", "google/gemini-3.8-flash",
+            "alibaba/qwen3.8-flash", "openai/gpt-5.6-terra"
+    );
+
     public static Consumer<LLMSite> FIXED_DEEPSEEK = site -> {
         if (site instanceof LLMOpenAISite openAISite) {
             Map<String, String> models = openAISite.models();
@@ -127,6 +133,7 @@ public final class DefaultLLMSite {
         AvailableSites.LLM_SITES.put(GEMINI.id(), GEMINI);
         AvailableSites.LLM_SITES.put(GROK.id(), GROK);
         AvailableSites.LLM_SITES.put(OPEN_ROUTER.id(), OPEN_ROUTER);
+        AvailableSites.LLM_SITES.put(AIMLAPI.id(), AIMLAPI);
 
         AvailableSites.FIXED_LLM_SITES.put(DEEPSEEK.id(), FIXED_DEEPSEEK);
         AvailableSites.FIXED_LLM_SITES.put(DOUBAO.id(), FIXED_THINKING);
